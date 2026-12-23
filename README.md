@@ -53,6 +53,6 @@
 - Для запуска SQL-проектов необходим доступ к исходным PostgreSQL-схемам `fantasy` и `real_estate`. Без этих баз повторная проверка числовых выводов ограничена.
 
 ## Контакты
-Telegram: [dreamoftiomaa](@dreamoftiomaa)
+Telegram: [dreamoftiomaa](https://t.me/dreamoftiomaa) \
 Email: tema.stolyarov@bk.ru
 
